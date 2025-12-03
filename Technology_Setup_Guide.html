@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Dr Siddalingaiah H S, Professor, Community Medicine, SIMSRH, Tumkur" />
+  <title>Technology Setup Guide</title>
+  <style>
+
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+color: #aaaaaa;
+}
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } 
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.at { color: #7d9029; } 
+code span.bn { color: #40a070; } 
+code span.bu { color: #008000; } 
+code span.cf { color: #007020; font-weight: bold; } 
+code span.ch { color: #4070a0; } 
+code span.cn { color: #880000; } 
+code span.co { color: #60a0b0; font-style: italic; } 
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.do { color: #ba2121; font-style: italic; } 
+code span.dt { color: #902000; } 
+code span.dv { color: #40a070; } 
+code span.er { color: #ff0000; font-weight: bold; } 
+code span.ex { } 
+code span.fl { color: #40a070; } 
+code span.fu { color: #06287e; } 
+code span.im { color: #008000; font-weight: bold; } 
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } 
+code span.kw { color: #007020; font-weight: bold; } 
+code span.op { color: #666666; } 
+code span.ot { color: #007020; } 
+code span.pp { color: #bc7a00; } 
+code span.sc { color: #4070a0; } 
+code span.ss { color: #bb6688; } 
+code span.st { color: #4070a0; } 
+code span.va { color: #19177c; } 
+code span.vs { color: #4070a0; } 
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } 
+</style>
+  <link rel="stylesheet" href="body { font-family: &#39;Segoe UI&#39;, Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; } h1, h2, h3 { color: #2c3e50; } a { color: blue; text-decoration: none; } a:hover { text-decoration: underline; } .toc { background: #f8f9fa; padding: 15px; border-radius: 5px; margin-bottom: 20px; } code { background: #f1f3f4; padding: 2px 4px; border-radius: 3px; } pre { background: #f1f3f4; padding: 15px; border-radius: 5px; overflow-x: auto; } table { border-collapse: collapse; width: 100%; } th, td { border: 1px solid #ddd; padding: 8px; text-align: left; } th { background-color: #f2f2f2; }" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Technology Setup Guide</h1>
+<p class="author">Dr Siddalingaiah H S, Professor, Community Medicine,
+SIMSRH, Tumkur</p>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#technology-setup-guide" id="toc-technology-setup-guide">Technology Setup Guide</a>
+<ul>
+<li><a href="#health-dimensions-module---digital-implementation" id="toc-health-dimensions-module---digital-implementation">Health
+Dimensions Module - Digital Implementation</a></li>
+<li><a href="#system-requirements" id="toc-system-requirements">System
+Requirements</a>
+<ul>
+<li><a href="#minimum-hardware-requirements" id="toc-minimum-hardware-requirements">Minimum Hardware
+Requirements</a></li>
+<li><a href="#recommended-hardware" id="toc-recommended-hardware">Recommended Hardware</a></li>
+<li><a href="#supported-platforms" id="toc-supported-platforms">Supported Platforms</a></li>
+</ul></li>
+<li><a href="#learning-management-system-lms-setup" id="toc-learning-management-system-lms-setup">Learning Management System
+(LMS) Setup</a>
+<ul>
+<li><a href="#moodle-setup" id="toc-moodle-setup">Moodle Setup</a></li>
+<li><a href="#canvas-setup" id="toc-canvas-setup">Canvas Setup</a></li>
+</ul></li>
+<li><a href="#google-workspace-configuration" id="toc-google-workspace-configuration">Google Workspace
+Configuration</a>
+<ul>
+<li><a href="#google-forms-quiz-setup" id="toc-google-forms-quiz-setup">Google Forms Quiz Setup</a></li>
+<li><a href="#google-sheets-data-collection" id="toc-google-sheets-data-collection">Google Sheets Data
+Collection</a></li>
+</ul></li>
+<li><a href="#interactive-components-deployment" id="toc-interactive-components-deployment">Interactive Components
+Deployment</a>
+<ul>
+<li><a href="#html-file-hosting" id="toc-html-file-hosting">HTML File
+Hosting</a></li>
+<li><a href="#local-development-setup" id="toc-local-development-setup">Local Development Setup</a></li>
+</ul></li>
+<li><a href="#video-content-setup" id="toc-video-content-setup">Video
+Content Setup</a>
+<ul>
+<li><a href="#youtubevimeo-hosting" id="toc-youtubevimeo-hosting">YouTube/Vimeo Hosting</a></li>
+<li><a href="#institutional-video-platform" id="toc-institutional-video-platform">Institutional Video
+Platform</a></li>
+</ul></li>
+<li><a href="#assessment-and-analytics" id="toc-assessment-and-analytics">Assessment and Analytics</a>
+<ul>
+<li><a href="#quiz-integration" id="toc-quiz-integration">Quiz
+Integration</a></li>
+<li><a href="#progress-tracking" id="toc-progress-tracking">Progress
+Tracking</a></li>
+</ul></li>
+<li><a href="#mobile-compatibility" id="toc-mobile-compatibility">Mobile
+Compatibility</a>
+<ul>
+<li><a href="#responsive-design-testing" id="toc-responsive-design-testing">Responsive Design Testing</a></li>
+<li><a href="#app-alternatives" id="toc-app-alternatives">App
+Alternatives</a></li>
+</ul></li>
+<li><a href="#security-and-privacy" id="toc-security-and-privacy">Security and Privacy</a>
+<ul>
+<li><a href="#data-protection" id="toc-data-protection">Data
+Protection</a></li>
+<li><a href="#access-control" id="toc-access-control">Access
+Control</a></li>
+</ul></li>
+<li><a href="#backup-and-recovery" id="toc-backup-and-recovery">Backup
+and Recovery</a>
+<ul>
+<li><a href="#data-backup-strategy" id="toc-data-backup-strategy">Data
+Backup Strategy</a></li>
+<li><a href="#disaster-recovery" id="toc-disaster-recovery">Disaster
+Recovery</a></li>
+</ul></li>
+<li><a href="#performance-optimization" id="toc-performance-optimization">Performance Optimization</a>
+<ul>
+<li><a href="#loading-speed-optimization" id="toc-loading-speed-optimization">Loading Speed Optimization</a></li>
+<li><a href="#bandwidth-considerations" id="toc-bandwidth-considerations">Bandwidth Considerations</a></li>
+</ul></li>
+<li><a href="#troubleshooting-guide" id="toc-troubleshooting-guide">Troubleshooting Guide</a>
+<ul>
+<li><a href="#common-issues-and-solutions" id="toc-common-issues-and-solutions">Common Issues and
+Solutions</a></li>
+<li><a href="#support-resources" id="toc-support-resources">Support
+Resources</a></li>
+</ul></li>
+<li><a href="#maintenance-and-updates" id="toc-maintenance-and-updates">Maintenance and Updates</a>
+<ul>
+<li><a href="#regular-maintenance-tasks" id="toc-regular-maintenance-tasks">Regular Maintenance Tasks</a></li>
+<li><a href="#update-procedures" id="toc-update-procedures">Update
+Procedures</a></li>
+</ul></li>
+<li><a href="#cost-analysis" id="toc-cost-analysis">Cost Analysis</a>
+<ul>
+<li><a href="#free-options" id="toc-free-options">Free Options</a></li>
+<li><a href="#paid-options" id="toc-paid-options">Paid Options</a></li>
+<li><a href="#total-estimated-costs" id="toc-total-estimated-costs">Total Estimated Costs</a></li>
+</ul></li>
+</ul></li>
+</ul>
+</nav>
+<h1 id="technology-setup-guide">Technology Setup Guide</h1>
+<h2 id="health-dimensions-module---digital-implementation">Health
+Dimensions Module - Digital Implementation</h2>
+<hr />
+<h2 id="system-requirements">System Requirements</h2>
+<h3 id="minimum-hardware-requirements">Minimum Hardware
+Requirements</h3>
+<ul>
+<li><strong>Computers:</strong> Modern desktop/laptop with web
+browser</li>
+<li><strong>Mobile Devices:</strong> Tablets/smartphones with modern
+browsers</li>
+<li><strong>Internet Connection:</strong> Stable broadband (minimum 5
+Mbps)</li>
+<li><strong>Display:</strong> 1024x768 resolution minimum</li>
+<li><strong>Storage:</strong> 500MB free space for local files</li>
+</ul>
+<h3 id="recommended-hardware">Recommended Hardware</h3>
+<ul>
+<li><strong>Computers:</strong> Windows 10+/macOS 10.14+/Ubuntu
+18.04+</li>
+<li><strong>Browsers:</strong> Chrome 90+, Firefox 88+, Safari 14+, Edge
+90+</li>
+<li><strong>RAM:</strong> 4GB minimum, 8GB recommended</li>
+<li><strong>Storage:</strong> 1GB free space for full installation</li>
+</ul>
+<h3 id="supported-platforms">Supported Platforms</h3>
+<ul>
+<li><strong>Operating Systems:</strong> Windows, macOS, Linux, iOS,
+Android</li>
+<li><strong>Browsers:</strong> All modern browsers with JavaScript
+enabled</li>
+<li><strong>Mobile:</strong> Responsive design works on all screen
+sizes</li>
+<li><strong>Offline:</strong> Core materials available without
+internet</li>
+</ul>
+<hr />
+<h2 id="learning-management-system-lms-setup">Learning Management System
+(LMS) Setup</h2>
+<h3 id="moodle-setup">Moodle Setup</h3>
+<ol type="1">
+<li><p><strong>Create Course:</strong></p>
+<pre><code>Course Name: Health and Its Dimensions
+Course Code: HDIM101
+Category: MBBS Year 1
+Format: Topics format</code></pre></li>
+<li><p><strong>Course Structure:</strong></p>
+<pre><code>Week 1: Foundations
+├── Lecture: Introduction to Health Dimensions
+├── Resource: Student Handout
+├── Activity: Health Wheel Interactive
+└── Quiz: Basic Concepts
+
+Week 2: Physical &amp; Mental Dimensions
+├── Lecture: Physical Health
+├── Video: Physical Dimension Deep Dive
+├── Activity: Personal Assessment
+└── Discussion: Clinical Applications</code></pre></li>
+<li><p><strong>Enable Features:</strong></p>
+<ul class="task-list">
+<li><label><input type="checkbox" checked></input>Completion
+tracking</label></li>
+<li><label><input type="checkbox" checked></input>Gradebook</label></li>
+<li><label><input type="checkbox" checked></input>Discussion
+forums</label></li>
+<li><label><input type="checkbox" checked></input>Quiz modules</label></li>
+<li><label><input type="checkbox" checked></input>Resource
+repositories</label></li>
+</ul></li>
+</ol>
+<h3 id="canvas-setup">Canvas Setup</h3>
+<ol type="1">
+<li><p><strong>Course Creation:</strong></p>
+<ul>
+<li>Import course template</li>
+<li>Set course details and syllabus</li>
+<li>Configure navigation menu</li>
+</ul></li>
+<li><p><strong>Module Structure:</strong></p>
+<pre><code>Module 1: Foundations
+├── Page: Introduction
+├── File: Student Handout
+├── External Tool: Interactive Components
+└── Quiz: Basic Concepts Assessment</code></pre></li>
+<li><p><strong>Integration Setup:</strong></p>
+<ul>
+<li>Enable external tools (Google Forms, YouTube)</li>
+<li>Configure grading schemes</li>
+<li>Set up communication tools</li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="google-workspace-configuration">Google Workspace
+Configuration</h2>
+<h3 id="google-forms-quiz-setup">Google Forms Quiz Setup</h3>
+<ol type="1">
+<li><p><strong>Create Form:</strong></p>
+<div class="sourceCode" id="cb4"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co">// Run this script in Google Apps Script</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">createHealthDimensionsQuiz</span>() {</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> form <span class="op">=</span> FormApp<span class="op">.</span><span class="fu">create</span>(<span class="st">&#39;Health Dimensions Assessment&#39;</span>)<span class="op">;</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>  <span class="co">// Form configuration code here</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div></li>
+<li><p><strong>Form Settings:</strong></p>
+<ul class="task-list">
+<li><label><input type="checkbox" checked></input>Email collection:
+Required</label></li>
+<li><label><input type="checkbox" checked></input>Limit to one response:
+Yes</label></li>
+<li><label><input type="checkbox" checked></input>Edit after submit:
+No</label></li>
+<li><label><input type="checkbox" checked></input>Progress bar:
+Yes</label></li>
+</ul></li>
+<li><p><strong>Question Import:</strong></p>
+<ul>
+<li>Use the provided MCQ_Quiz_Google_Script.js</li>
+<li>Run script to auto-populate questions</li>
+<li>Configure answer keys and feedback</li>
+</ul></li>
+</ol>
+<h3 id="google-sheets-data-collection">Google Sheets Data
+Collection</h3>
+<ol type="1">
+<li><p><strong>Response Sheet Setup:</strong></p>
+<pre><code>Sheet Name: Quiz Responses
+Columns: Timestamp, Email, Name, Roll No, Year, Q1-Q25, Score, Percentage</code></pre></li>
+<li><p><strong>Automated Analysis:</strong></p>
+<div class="sourceCode" id="cb6"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">analyzeResponses</span>() {</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> sheet <span class="op">=</span> SpreadsheetApp<span class="op">.</span><span class="fu">getActiveSheet</span>()<span class="op">;</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> data <span class="op">=</span> sheet<span class="op">.</span><span class="fu">getDataRange</span>()<span class="op">.</span><span class="fu">getValues</span>()<span class="op">;</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>  <span class="co">// Analysis code for scoring and reporting</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div></li>
+<li><p><strong>Dashboard Creation:</strong></p>
+<ul>
+<li>Create charts for performance analysis</li>
+<li>Set up automated email reports</li>
+<li>Configure data validation</li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="interactive-components-deployment">Interactive Components
+Deployment</h2>
+<h3 id="html-file-hosting">HTML File Hosting</h3>
+<ol type="1">
+<li><p><strong>Web Server Setup:</strong></p>
+<ul>
+<li>Use GitHub Pages (free)</li>
+<li>Institutional web server</li>
+<li>Local development server</li>
+</ul></li>
+<li><p><strong>File Structure:</strong></p>
+<pre><code>health-dimensions/
+├── index.html (main interactive page)
+├── css/
+│   └── styles.css
+├── js/
+│   └── interactions.js
+└── assets/
+    └── images/</code></pre></li>
+<li><p><strong>CORS Configuration:</strong></p>
+<div class="sourceCode" id="cb8"><pre class="sourceCode apache"><code class="sourceCode apache"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># .htaccess for Apache</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="fu">&lt;FilesMatch</span><span class="at"> &quot;\.(html|css|js)$&quot;</span><span class="fu">&gt;</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>  Header<span class="st"> set Access-Control-Allow-Origin &quot;*&quot;</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="fu">&lt;/FilesMatch&gt;</span></span></code></pre></div></li>
+</ol>
+<h3 id="local-development-setup">Local Development Setup</h3>
+<ol type="1">
+<li><p><strong>Node.js Installation:</strong></p>
+<div class="sourceCode" id="cb9"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Install Node.js</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="ex">curl</span> <span class="at">-fsSL</span> https://deb.nodesource.com/setup_18.x <span class="kw">|</span> <span class="fu">sudo</span> <span class="at">-E</span> bash <span class="at">-</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> apt-get install <span class="at">-y</span> nodejs</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Install http-server</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a><span class="ex">npm</span> install <span class="at">-g</span> http-server</span></code></pre></div></li>
+<li><p><strong>Run Local Server:</strong></p>
+<div class="sourceCode" id="cb10"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> health-dimensions-project</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="ex">http-server</span> <span class="at">-p</span> 8080 <span class="at">-c-1</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Access at http://localhost:8080</span></span></code></pre></div></li>
+<li><p><strong>Testing:</strong></p>
+<ul>
+<li>Open in multiple browsers</li>
+<li>Test on mobile devices</li>
+<li>Verify all interactive features</li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="video-content-setup">Video Content Setup</h2>
+<h3 id="youtubevimeo-hosting">YouTube/Vimeo Hosting</h3>
+<ol type="1">
+<li><p><strong>Channel Creation:</strong></p>
+<pre><code>Channel Name: Health Dimensions Educational Series
+Description: MBBS educational content on multidimensional health
+Playlist: Health Dimensions Module</code></pre></li>
+<li><p><strong>Video Upload Process:</strong></p>
+<ul>
+<li>Upload videos in 1080p</li>
+<li>Add chapters and timestamps</li>
+<li>Include captions/subtitles</li>
+<li>Create custom thumbnails</li>
+</ul></li>
+<li><p><strong>Privacy Settings:</strong></p>
+<ul>
+<li>Unlisted (for institutional access)</li>
+<li>Private (for testing)</li>
+<li>Public (for open access)</li>
+</ul></li>
+</ol>
+<h3 id="institutional-video-platform">Institutional Video Platform</h3>
+<ol type="1">
+<li><strong>Moodle Integration:</strong>
+<ul>
+<li>Upload videos to Moodle repository</li>
+<li>Embed in course pages</li>
+<li>Track viewing progress</li>
+</ul></li>
+<li><strong>Kaltura Setup:</strong>
+<ul>
+<li>Create media space</li>
+<li>Upload video series</li>
+<li>Generate embed codes</li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="assessment-and-analytics">Assessment and Analytics</h2>
+<h3 id="quiz-integration">Quiz Integration</h3>
+<ol type="1">
+<li><p><strong>Moodle Quiz Setup:</strong></p>
+<pre><code>Quiz Name: Health Dimensions Final Assessment
+Time Limit: 45 minutes
+Attempts Allowed: 1
+Grading Method: Highest grade
+Review Options: After attempt</code></pre></li>
+<li><p><strong>Question Bank Creation:</strong></p>
+<ul>
+<li>Import questions from Assessment_Quiz.md</li>
+<li>Categorize by difficulty and topic</li>
+<li>Set up random question selection</li>
+</ul></li>
+<li><p><strong>Automated Grading:</strong></p>
+<ul>
+<li>Enable auto-grading for MCQs</li>
+<li>Manual grading for essay questions</li>
+<li>Rubric-based assessment for projects</li>
+</ul></li>
+</ol>
+<h3 id="progress-tracking">Progress Tracking</h3>
+<ol type="1">
+<li><p><strong>Completion Tracking:</strong></p>
+<div class="sourceCode" id="cb13"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co">// Moodle completion criteria</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>completion<span class="op">:</span> {</span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">completionview</span><span class="op">:</span> <span class="dv">1</span><span class="op">,</span>    <span class="co">// Require view</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">completiongrade</span><span class="op">:</span> <span class="dv">1</span><span class="op">,</span>   <span class="co">// Require grade</span></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">completionpass</span><span class="op">:</span> <span class="dv">1</span>     <span class="co">// Require passing grade</span></span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div></li>
+<li><p><strong>Analytics Setup:</strong></p>
+<ul>
+<li>Enable learning analytics</li>
+<li>Track time spent on activities</li>
+<li>Monitor quiz performance</li>
+<li>Generate progress reports</li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="mobile-compatibility">Mobile Compatibility</h2>
+<h3 id="responsive-design-testing">Responsive Design Testing</h3>
+<ol type="1">
+<li><strong>Browser Developer Tools:</strong>
+<ul>
+<li>Chrome DevTools device emulation</li>
+<li>Firefox Responsive Design Mode</li>
+<li>Safari Web Inspector</li>
+</ul></li>
+<li><strong>Real Device Testing:</strong>
+<ul>
+<li>iOS Safari testing</li>
+<li>Android Chrome testing</li>
+<li>Tablet compatibility</li>
+</ul></li>
+<li><strong>Touch Interactions:</strong>
+<ul>
+<li>Test all clickable elements</li>
+<li>Verify swipe gestures</li>
+<li>Check pinch-to-zoom</li>
+</ul></li>
+</ol>
+<h3 id="app-alternatives">App Alternatives</h3>
+<ol type="1">
+<li><p><strong>Progressive Web App (PWA):</strong></p>
+<div class="sourceCode" id="cb14"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="co">// manifest.json</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>{</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;name&quot;</span><span class="op">:</span> <span class="st">&quot;Health Dimensions&quot;</span><span class="op">,</span></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;short_name&quot;</span><span class="op">:</span> <span class="st">&quot;HD&quot;</span><span class="op">,</span></span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;start_url&quot;</span><span class="op">:</span> <span class="st">&quot;/index.html&quot;</span><span class="op">,</span></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;display&quot;</span><span class="op">:</span> <span class="st">&quot;standalone&quot;</span><span class="op">,</span></span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>  <span class="st">&quot;theme_color&quot;</span><span class="op">:</span> <span class="st">&quot;#FF6B6B&quot;</span></span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div></li>
+<li><p><strong>Mobile App Development:</strong></p>
+<ul>
+<li>React Native for native apps</li>
+<li>Cordova/PhoneGap for hybrid apps</li>
+<li>App store deployment</li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="security-and-privacy">Security and Privacy</h2>
+<h3 id="data-protection">Data Protection</h3>
+<ol type="1">
+<li><strong>GDPR Compliance:</strong>
+<ul>
+<li>Obtain consent for data collection</li>
+<li>Provide data deletion options</li>
+<li>Secure data storage</li>
+</ul></li>
+<li><strong>Student Privacy:</strong>
+<ul>
+<li>Anonymous quiz options</li>
+<li>Secure login systems</li>
+<li>Encrypted data transmission</li>
+</ul></li>
+</ol>
+<h3 id="access-control">Access Control</h3>
+<ol type="1">
+<li><strong>User Authentication:</strong>
+<ul>
+<li>Institutional login integration</li>
+<li>Guest access for public content</li>
+<li>Role-based permissions</li>
+</ul></li>
+<li><strong>Content Protection:</strong>
+<ul>
+<li>Digital Rights Management (DRM)</li>
+<li>Watermarking for sensitive content</li>
+<li>Access logging and monitoring</li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="backup-and-recovery">Backup and Recovery</h2>
+<h3 id="data-backup-strategy">Data Backup Strategy</h3>
+<ol type="1">
+<li><p><strong>Automated Backups:</strong></p>
+<div class="sourceCode" id="cb15"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Cron job for daily backups</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="ex">0</span> 2 <span class="pp">*</span> <span class="pp">*</span> <span class="pp">*</span> tar <span class="at">-czf</span> /backup/health-dimensions-<span class="va">$(</span><span class="fu">date</span> +%Y%m%d<span class="va">)</span>.tar.gz /var/www/health-dimensions</span></code></pre></div></li>
+<li><p><strong>Cloud Storage:</strong></p>
+<ul>
+<li>Google Drive integration</li>
+<li>AWS S3 backup</li>
+<li>Institutional cloud storage</li>
+</ul></li>
+<li><p><strong>Version Control:</strong></p>
+<div class="sourceCode" id="cb16"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Git repository setup</span></span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> init</span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> add .</span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> commit <span class="at">-m</span> <span class="st">&quot;Initial deployment&quot;</span></span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> push origin main</span></code></pre></div></li>
+</ol>
+<h3 id="disaster-recovery">Disaster Recovery</h3>
+<ol type="1">
+<li><strong>Offline Materials:</strong>
+<ul>
+<li>PDF versions of all content</li>
+<li>Printed handouts backup</li>
+<li>Local server fallback</li>
+</ul></li>
+<li><strong>Recovery Procedures:</strong>
+<ul>
+<li>Step-by-step recovery guide</li>
+<li>Contact information for support</li>
+<li>Alternative delivery methods</li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="performance-optimization">Performance Optimization</h2>
+<h3 id="loading-speed-optimization">Loading Speed Optimization</h3>
+<ol type="1">
+<li><p><strong>Image Optimization:</strong></p>
+<div class="sourceCode" id="cb17"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Compress images</span></span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a><span class="ex">mogrify</span> <span class="at">-resize</span> 1920x1080 <span class="at">-quality</span> 80% <span class="pp">*</span>.jpg</span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Convert to WebP</span></span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a><span class="ex">cwebp</span> input.png <span class="at">-o</span> output.webp</span></code></pre></div></li>
+<li><p><strong>Code Minification:</strong></p>
+<div class="sourceCode" id="cb18"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="co">// webpack.config.js</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>module<span class="op">.</span><span class="at">exports</span> <span class="op">=</span> {</span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">optimization</span><span class="op">:</span> {</span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>    <span class="dt">minimize</span><span class="op">:</span> <span class="kw">true</span><span class="op">,</span></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>    <span class="dt">minimizer</span><span class="op">:</span> [<span class="kw">new</span> <span class="fu">TerserPlugin</span>()]</span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>}<span class="op">;</span></span></code></pre></div></li>
+<li><p><strong>Caching Strategy:</strong></p>
+<div class="sourceCode" id="cb19"><pre class="sourceCode javascript"><code class="sourceCode javascript"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="co">// Service worker for caching</span></span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>self<span class="op">.</span><span class="fu">addEventListener</span>(<span class="st">&#39;install&#39;</span><span class="op">,</span> <span class="bu">event</span> <span class="kw">=&gt;</span> {</span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>  <span class="bu">event</span><span class="op">.</span><span class="fu">waitUntil</span>(</span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>    caches<span class="op">.</span><span class="fu">open</span>(<span class="st">&#39;health-dimensions-v1&#39;</span>)<span class="op">.</span><span class="fu">then</span>(cache <span class="kw">=&gt;</span> {</span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>      <span class="cf">return</span> cache<span class="op">.</span><span class="fu">addAll</span>([</span>
+<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a>        <span class="st">&#39;/&#39;</span><span class="op">,</span></span>
+<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a>        <span class="st">&#39;/index.html&#39;</span><span class="op">,</span></span>
+<span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a>        <span class="st">&#39;/css/styles.css&#39;</span><span class="op">,</span></span>
+<span id="cb19-9"><a href="#cb19-9" aria-hidden="true" tabindex="-1"></a>        <span class="st">&#39;/js/app.js&#39;</span></span>
+<span id="cb19-10"><a href="#cb19-10" aria-hidden="true" tabindex="-1"></a>      ])<span class="op">;</span></span>
+<span id="cb19-11"><a href="#cb19-11" aria-hidden="true" tabindex="-1"></a>    })</span>
+<span id="cb19-12"><a href="#cb19-12" aria-hidden="true" tabindex="-1"></a>  )<span class="op">;</span></span>
+<span id="cb19-13"><a href="#cb19-13" aria-hidden="true" tabindex="-1"></a>})<span class="op">;</span></span></code></pre></div></li>
+</ol>
+<h3 id="bandwidth-considerations">Bandwidth Considerations</h3>
+<ol type="1">
+<li><p><strong>Progressive Loading:</strong></p>
+<ul>
+<li>Lazy load images</li>
+<li>Stream videos on demand</li>
+<li>Load content in chunks</li>
+</ul></li>
+<li><p><strong>Compression:</strong></p>
+<div class="sourceCode" id="cb20"><pre class="sourceCode apache"><code class="sourceCode apache"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Enable gzip compression</span></span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a><span class="fu">&lt;IfModule</span><span class="at"> mod_deflate.c</span><span class="fu">&gt;</span></span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>  AddOutputFilterByType<span class="st"> DEFLATE text/plain</span></span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>  AddOutputFilterByType<span class="st"> DEFLATE text/html</span></span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a>  AddOutputFilterByType<span class="st"> DEFLATE text/xml</span></span>
+<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a>  AddOutputFilterByType<span class="st"> DEFLATE text/css</span></span>
+<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a>  AddOutputFilterByType<span class="st"> DEFLATE application/xml</span></span>
+<span id="cb20-8"><a href="#cb20-8" aria-hidden="true" tabindex="-1"></a>  AddOutputFilterByType<span class="st"> DEFLATE application/xhtml+xml</span></span>
+<span id="cb20-9"><a href="#cb20-9" aria-hidden="true" tabindex="-1"></a>  AddOutputFilterByType<span class="st"> DEFLATE application/rss+xml</span></span>
+<span id="cb20-10"><a href="#cb20-10" aria-hidden="true" tabindex="-1"></a>  AddOutputFilterByType<span class="st"> DEFLATE application/javascript</span></span>
+<span id="cb20-11"><a href="#cb20-11" aria-hidden="true" tabindex="-1"></a>  AddOutputFilterByType<span class="st"> DEFLATE application/x-javascript</span></span>
+<span id="cb20-12"><a href="#cb20-12" aria-hidden="true" tabindex="-1"></a><span class="fu">&lt;/IfModule&gt;</span></span></code></pre></div></li>
+</ol>
+<hr />
+<h2 id="troubleshooting-guide">Troubleshooting Guide</h2>
+<h3 id="common-issues-and-solutions">Common Issues and Solutions</h3>
+<ol type="1">
+<li><p><strong>Interactive Components Not Loading:</strong></p>
+<pre><code>Problem: JavaScript disabled or blocked
+Solution: Enable JavaScript in browser settings
+Alternative: Provide static versions of content</code></pre></li>
+<li><p><strong>Video Playback Issues:</strong></p>
+<pre><code>Problem: Unsupported format or slow connection
+Solution: Use multiple video formats (MP4, WebM)
+Alternative: Provide download links for offline viewing</code></pre></li>
+<li><p><strong>Quiz Submission Failures:</strong></p>
+<pre><code>Problem: Network timeout or form errors
+Solution: Implement auto-save functionality
+Alternative: Allow offline quiz completion</code></pre></li>
+<li><p><strong>Mobile Display Problems:</strong></p>
+<pre><code>Problem: Responsive design not working
+Solution: Update viewport meta tag
+Alternative: Provide mobile-specific versions</code></pre></li>
+</ol>
+<h3 id="support-resources">Support Resources</h3>
+<ul>
+<li><strong>Technical Documentation:</strong> Comprehensive setup
+guides</li>
+<li><strong>Help Desk:</strong> 24/7 technical support contact</li>
+<li><strong>User Forums:</strong> Community troubleshooting</li>
+<li><strong>Video Tutorials:</strong> Step-by-step setup videos</li>
+</ul>
+<hr />
+<h2 id="maintenance-and-updates">Maintenance and Updates</h2>
+<h3 id="regular-maintenance-tasks">Regular Maintenance Tasks</h3>
+<ol type="1">
+<li><strong>Weekly:</strong>
+<ul>
+<li>Monitor system performance</li>
+<li>Check for broken links</li>
+<li>Review user feedback</li>
+</ul></li>
+<li><strong>Monthly:</strong>
+<ul>
+<li>Update content with new research</li>
+<li>Refresh interactive components</li>
+<li>Analyze usage statistics</li>
+</ul></li>
+<li><strong>Quarterly:</strong>
+<ul>
+<li>Major content updates</li>
+<li>Technology upgrades</li>
+<li>Security patches</li>
+</ul></li>
+</ol>
+<h3 id="update-procedures">Update Procedures</h3>
+<ol type="1">
+<li><p><strong>Content Updates:</strong></p>
+<div class="sourceCode" id="cb25"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Pull latest changes</span></span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull origin main</span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Test updates locally</span></span>
+<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a><span class="ex">npm</span> test</span>
+<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Deploy to production</span></span>
+<span id="cb25-6"><a href="#cb25-6" aria-hidden="true" tabindex="-1"></a><span class="ex">npm</span> run deploy</span></code></pre></div></li>
+<li><p><strong>Version Control:</strong></p>
+<ul>
+<li>Semantic versioning (1.0.0)</li>
+<li>Changelog maintenance</li>
+<li>Rollback procedures</li>
+</ul></li>
+</ol>
+<hr />
+<h2 id="cost-analysis">Cost Analysis</h2>
+<h3 id="free-options">Free Options</h3>
+<ul>
+<li><strong>GitHub Pages:</strong> Free static hosting</li>
+<li><strong>Google Forms:</strong> Free quiz creation</li>
+<li><strong>YouTube:</strong> Free video hosting</li>
+<li><strong>Moodle:</strong> Open-source LMS</li>
+</ul>
+<h3 id="paid-options">Paid Options</h3>
+<ul>
+<li><strong>Custom Domain:</strong> $10-20/year</li>
+<li><strong>Cloud Hosting:</strong> $5-50/month</li>
+<li><strong>Premium LMS:</strong> $200-2000/year</li>
+<li><strong>Video Analytics:</strong> $10-100/month</li>
+</ul>
+<h3 id="total-estimated-costs">Total Estimated Costs</h3>
+<ul>
+<li><strong>Free Implementation:</strong> $0</li>
+<li><strong>Basic Setup:</strong> $50-200/year</li>
+<li><strong>Full Institutional Setup:</strong> $500-2000/year</li>
+<li><strong>Enterprise Solution:</strong> $5000+/year</li>
+</ul>
+<hr />
+<p><em>This technology setup guide provides comprehensive instructions
+for implementing the Health Dimensions module digitally. Choose options
+based on your institutional resources and technical
+capabilities.</em></p>
+<p><strong>Technical Requirements Reviewed:</strong> November 2024
+<strong>Compatibility Tested:</strong> Chrome, Firefox, Safari, Edge
+<strong>Mobile Tested:</strong> iOS Safari, Android Chrome</p>
+</body>
+</html>
